@@ -46,7 +46,7 @@ img, svg { display: block; }
 
 .nav-logo {
   display: flex; align-items: center; gap: 10px;
-  font-size: 16px; font-weight: 600; letter-spacing: -0.3px;
+  font-size: 15px; font-weight: 700; letter-spacing: -0.5px;
   color: var(--text);
 }
 .nav-logo:hover { color: var(--red-light); }
